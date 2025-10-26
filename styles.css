@@ -1,0 +1,272 @@
+body {
+  background-color: rgb(20, 21, 41);
+  height: 100vh;
+  justify-content: center;
+  align-items: center;
+}
+/* author section style start */
+.container {
+  background-color: #1e2533;
+  color: aliceblue;
+  justify-content: center;
+  box-shadow: 0 0 10px rgba(0, 180, 216, 0.3);
+  width: 90%;
+  max-width: 900px;
+  width: 100%;
+  margin: 30px auto;
+}
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  padding: 10px 0;
+}
+.card {
+  background: #8690ab;
+  border: 1px solid rgba(182, 13, 13, 0.04);
+  color: aliceblue;
+}
+.capsule {
+  background-color: #2a3248;
+  display: flex;
+  gap: 20px;
+  margin-top: 20px;
+}
+#nav-library {
+  border-radius: 10px;
+  background-color: #415a77;
+  border: solid 1px #6593c9;
+}
+#nav-author {
+  border-radius: 10px;
+  border: solid 1px #6593c9;
+}
+:hover#nav-author {
+  background-color: #415a77;
+}
+#nav-learn {
+  border-radius: 10px;
+  border: solid 1px #6593c9;
+}
+:hover#nav-learn {
+  background-color: #415a77;
+}
+.meta,
+.notes {
+  flex: 1;
+  background: #2a3248;
+  padding: 15px;
+  border-radius: 10px;
+}
+label {
+  display: block;
+  margin-top: 10px;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  margin-top: 5px;
+  background: #161b29;
+  border: none;
+  color: white;
+  border-radius: 6px;
+  padding: 8px;
+  flex-wrap: wrap;
+}
+
+.btn1 {
+  background-color: #161b29;
+  border-radius: 5px;
+  padding: 5px;
+  color: aliceblue;
+  border: 1px solid #415a77;
+  gap: 2px;
+  margin-bottom: 40px;
+  cursor:pointer;
+}
+
+.btn2 {
+  background-color: #161b29;
+  border-radius: 5px;
+  padding: 5px;
+  color: aliceblue;
+  border: 1px solid #415a77;
+  gap: 2px;
+  margin-bottom: 40px;
+  cursor:pointer;
+}
+.btn3 {
+  background-color: #161b29;
+  border-radius: 5px;
+  color: aliceblue;
+  border: 1px solid #415a77;
+  cursor:pointer;
+}
+.btn4 {
+  background-color: #291c16;
+  border-radius: 5px;
+  color: rgb(228, 24, 24);
+  border: 1px solid #415a77;
+  cursor:pointer;
+}
+:hover.btn {
+  color: #2a3248;
+  color: aliceblue;
+}
+.save {
+  display: flex;
+}
+section {
+  display: none;
+}
+
+section.active {
+  display: block;
+}
+
+.save-message {
+  position: fixed;
+  top: -50px;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: #28a745;
+  color: white;
+  padding: 12px 20px;
+  border-radius: 8px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+  transition: top 0.5s ease;
+  z-index: 9999;
+}
+.save-message.show {
+  top: 20px;
+}
+.section-flashcard {
+  background: #161b29;
+  margin-top: 400px;
+  padding: 10px;
+  border-radius: 8px;
+  margin-top: 12px;
+}
+.section-quiz {
+  background: #161b29;
+  padding: 10px;
+  border-radius: 8px;
+  margin-top: 12px;
+}
+.text {
+  color: aliceblue;
+}
+.selector {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+.select {
+  background: #161b29;
+  padding: 10px 0px;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.02);
+  color: #d6e9f0;
+}
+.export {
+  display: inline-flex;
+  gap: 8px;
+  align-items: center;
+  padding: 10px 20px;
+  background-color: #768185;
+  border-radius: 8px;
+  border: 0;
+  color: #fff;
+  cursor: pointer;
+}
+.button {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+}
+/* learn button section style */
+#note {
+  background-color: #2a3248;
+  border: 1px solid #415a77;
+  width: 15vw;
+  color: aliceblue;
+  border-radius: 5px;
+}
+
+#flashcard {
+  background-color: #2a3248;
+  border: 1px solid #415a77;
+  width: 15vw;
+  color: aliceblue;
+  border-radius: 5px;
+}
+
+#quiz {
+  background-color: #2a3248;
+  border: 1px solid #415a77;
+  width: 15vw;
+  color: aliceblue;
+  border-radius: 5px;
+}
+#prevBtn {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+}
+
+#nextBtn {
+  background-color: #28a745;
+  color: white;
+  border: none;
+  border-radius: 6px;
+}
+
+#markKnown {
+  background-color: #ffc107;
+  color: black;
+  border: none;
+  border-radius: 6px;
+}
+
+#markUnknown {
+  background-color: #dc3545;
+  color: white;
+  border: none;
+  border-radius: 6px;
+}
+
+#retakeBtn {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+}
+
+#toFlashBtn {
+  background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+}
+#cardFront {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+.footer{
+  
+  color: aliceblue;
+  justify-content: center;
+  width: 80%;
+  max-width: 500px;
+  margin: 30px auto;
+}
+.footer p{
+  font-size: 15px;
+}
+
+

@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="fa">
+<head>
+  <link rel="icon" href="favicon-32x32.png" type="images/x-icon" />
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Pocket Classroom</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+ 
+   
+</head>
+<body>
+  <!-- NAV -->
+  <nav class="navbar navbar-dark bg-dark sticky-top">
+    <div class="container-fluid">
+      <a class="navbar-brand fw-bold" href="#">📚 Pocket Classroom</a>
+      <div>
+        <button class="btn btn-sm btn-outline-light" id="nav-library">Library</button>
+        <button class="btn btn-sm btn-outline-light" id="nav-author">Author</button>
+        <button class="btn btn-sm btn-outline-light" id="nav-learn">Learn</button>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container py-4">
+    <!-- LIBRARY -->
+    <section id="library" class="active">
+      <div class="d-flex justify-content-between align-items-center mb-3">
+        <div>
+          <h2 class="h4">Your Capsules</h2>
+          <p class="text">Create, import, export and manage capsules (saved locally).</p>
+        </div>
+        <div>
+          <button class="btn btn-success btn-sm" id="btn-N">➕ New Capsule</button>
+          <button class="btn btn-secondary btn-sm" id="btn-import">📥 Import JSON</button>
+        </div>
+      </div>
+      <div id="capsule-grid" class="row g-3"></div>
+    </section>
+
+    <!-- AUTHOR -->
+    <section id="author">
+      <div class="header mb-3 d-flex justify-content-between">
+        <div>
+          <h3>Author Capsule</h3>
+          <p class="text"> notes, flashcards and quizzes. Auto-saves locally.</p>
+        </div>
+        <div>
+          <button id="btn-B" class="btn2 btn-light btn-sm">← Back</button>
+          <button id="btn-S" class="btn1 btn-primary btn-sm">💾 Save</button>
+        </div>
+      </div>
+
+      <div class="capsule">
+        <div class="meta">
+          <label class="form-label">Title*</label>
+          <input type="text" id="title"  placeholder="e.g. Intro to DOM">
+
+          <label class="form-label">Subject</label>
+          <input type="text" id="subject"  placeholder="e.g. web">
+
+          <label class="form-label">Level</label>
+          <select id="level">
+            <option>Beginner</option>
+            <option>Intermediate</option>
+            <option>Advanced</option>
+          </select>
+
+          <label class="form-label">Description</label>
+          <textarea id="description"  rows="3" placeholder="1-2 sentence"></textarea>
+
+          <!-- Flashcards -->
+          <div class="section-flashcard">
+            <div class="d-flex justify-content-between align-items-center mb-1">
+              <strong>Flashcards</strong>
+              <div>
+                <button class="btn btn-sm btn-outline-light" id="add-flashcard">+ Add</button>
+                <button class="btn btn-sm btn-outline-danger" id="clear-flashcards">clear</button>
+              </div>
+            </div>
+            <div id="flashcards-list"></div>
+            <div id="flashcards-empty" class="text">Add flashcards.</div>
+          </div>
+        </div>
+
+        <div class="col-md-8">
+          <label class="form-label">Notes (one per line)</label>
+          <textarea id="notes" rows="8" placeholder="Html sentence content / CSS style / JavaScript adds interaction"></textarea>
+
+          <!-- Quiz -->
+          <div class="section-quiz">
+            <div class="d-flex justify-content-between align-items-center mb-1">
+              <strong>Quiz</strong>
+              <div>
+                <button class="btn btn-sm btn-outline-light" id="add-quiz">+ Add</button>
+                <button class="btn btn-sm btn-outline-danger" id="clear-quiz">Clear</button>
+              </div>
+            </div>
+            <div id="quiz-list"></div>
+            <div id="quiz-empty" class="text">Add quizzes.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Learn Section -->
+    <section id="learn" >
+      <div class="header">
+        <h2>Learn Mode</h2>
+      </div>
+      <div class="selector">
+          <select id="courseSelect" class="select" aria-label="Select course">
+            <option>Intro to Web Basics</option>
+            <option>HTML Essentials</option>
+          </select>
+          <button id="exportBtn" class="export">Export</button>
+        </div>
+      </div>
+      <p class="text-light">This section will be implemented later.</p>
+      <div class="button">
+        <div><button id="note">Notes</button></div>
+        <div><button id="flashcard">flashcard</button></div>
+        <div><button id="quiz">quiz</button></div>
+      </div>
+    </section>
+    
+  </main>
+  <!-- footer -->
+  <footer class="bg-dark text-light py-4">
+  <div class="footer">
+    <div class="row justify-content-center align-items-center text-center">
+      <div class="col-md-4 mb-2 mb-md-0">
+        <p class="mb-0">© 2025 Pocket Class roome. All rights reserved.</p>
+      </div>
+
+      <div class="col-md-1 d-none d-md-block">
+        <div style="border-left: 2px solid #888; height: 40px; margin: 0 auto;"></div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="d-flex justify-content-center gap-3">
+          <a href="https://github.com/sadafamiri" target="_blank" class="text-light">
+            <i class="bi bi-github" style="font-size: 1.5rem;"></i>
+          </a>
+          <a href="https://x.com/sadafamiri1385" target="_blank" class="text-light">
+            <i class="bi bi-twitter" style="font-size: 1.5rem;"></i>
+          </a>
+          <a href="https://www.instagram.com/osay_amiri_1385?igsh=MTdjNzhlMjZ0NWxlNg%3D%3D&utm_source=qr" target="_blank" class="text-light">
+            <i class="bi bi-instagram" style="font-size: 1.5rem;"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+  <!-- SCRIPTS (single file logic) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="author.js"></script>
+   <script src="library.js"></script>
+  <script src="learn.js"></script>
+  <script src="strong.js"></script>
+</body>
+</html>
